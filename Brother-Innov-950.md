@@ -18,6 +18,8 @@
       ```bash
       sudo apt install python-shapely python-appdirs python-networkx python-backports.functools-lru-cache
       ```
+    [Источник](https://github.com/lexelby/inkscape-embroidery#python-dependencies)
+
    2. Установка расширения
       ```bash
       # клонирование репозитория в текущую папку
