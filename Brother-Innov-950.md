@@ -16,10 +16,11 @@
       sudo apt install inkscape
       ```
 2. Расширение-конвертер Inkscape **SVG -> CSV** [inkscape-embroidery]
-   1. Установка зависимостей:
+   1. Установка зависимостей (для Debian, all-in-one):
       ```bash
       sudo apt install python-shapely python-appdirs python-networkx python-backports.functools-lru-cache
       ```
+
     [Источник](https://github.com/lexelby/inkscape-embroidery#python-dependencies)
 
    2. Установка расширения
