@@ -10,7 +10,8 @@
 
 ## Швейная машина Brother Innov 950 принимает на вышивку два вида формата: pes и dst. 
 
-pes - собственный формат Brother 
+pes - собственный формат Brother
+
 dst - универсальный формат
 
 В данном гайде мы будем конвертировать в dst.
@@ -68,3 +69,13 @@ dst - универсальный формат
 [inkscape-embroidery]: https://github.com/lexelby/inkscape-embroidery
 [Embroidermodder]: https://github.com/Embroidermodder/Embroidermodder
 [guide]: https://github.com/lexelby/inkscape-embroidery#embroidery-parameters
+
+# Где покупать расходники
+
+## Ткань
+
+## Нитки
+
+## Иголки
+
+## Стабилизирующий материал
