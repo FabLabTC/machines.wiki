@@ -57,7 +57,7 @@ dst - универсальный формат
    2. Соберите только конвертер libembroidery-convert
       ```bash
       cd Embroidermodder/libembroidery-convert/
-      qmake & make
+      qmake && make
       # подробнее о возможны форматах конвертации
       ./libembroidery-convert --help
       ```
@@ -78,4 +78,4 @@ dst - универсальный формат
 
 ## Иголки
 
-## Стабилизирующий материал
+## Стабилизирующий материал (флизелин)
