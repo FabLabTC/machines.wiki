@@ -19,7 +19,7 @@
 * 3D принтер Picaso Designer
 * 3D сканер bq Ciclop 
 * Робо-рука Dobot Magician
-* Швейная машинка с ЧПУ [Brother Innov 950/950D](Brother-Innov-950)
+* [Швейная машинка с ЧПУ Brother Innov 950/950D](Brother-Innov-950)
 * Фотоаппарат Canon EOS 750D с объективом
 * Квадрокоптер DJI Mavic Pro
 * Наборы для занятий робототехникой ROBBO
