@@ -78,7 +78,7 @@
       ```
    4. Переместите ваш *.dst файл в корень USB флешки и загрузите его в швейную машинку.
 		## Готово! 
-		![лиса луна](http://wiki-vk.ru/s/126/128/5.png)
+<img src="https://raw.githubusercontent.com/wiki/FablabTC/machines/images/sonic.png" width="250">
 
 [Оригинальное руководство]: http://download.brother.com/welcome/doch000668/nv950ug01ru.pdf
 [Подробнее]: https://www.embroidery.com/help.ec?docid=225
