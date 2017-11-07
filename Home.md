@@ -7,7 +7,7 @@
 * Мини фрезерный станок Roland iModella
 * [Лазерный гравер Raylogic 11G 1610 Лайт](Raylogic-11G-1610-Lite)
 * Лазерный гравер LTT6040 40x60 см
-* Плоттер Roland CAMM-1 GX-24
+* Плоттер Roland CAMM-1 GS-24
 * Токарный станок JET BD-10VS
 * 3D принтер Voltera V-One
 * 3D принтер CTC Creator
