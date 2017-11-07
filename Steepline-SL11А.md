@@ -1,4 +1,4 @@
-![](https://i.imgur.com/yyzkPSK.jpg)
+<img src="https://i.imgur.com/yyzkPSK.jpg" width="300">
 
 # Технические характеристики
 
