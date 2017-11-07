@@ -1,3 +1,4 @@
+![](https://i.imgur.com/yyzkPSK.jpg)
 
 # Технические характеристики
 
