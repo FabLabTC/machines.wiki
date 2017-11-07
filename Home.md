@@ -2,7 +2,7 @@
 
 ## Высокотехнологичное оборудование
 
-* [Фрезерный станок Steepline SL11А 040817](Steepline SL11А)
+* [Фрезерный станок Steepline SL11А 040817](Steepline-SL11А)
 * [Фрезерный станок DFMill](DFMill)
 * Мини фрезерный станок Roland iModella
 * [Лазерный гравер Raylogic 11G 1610 Лайт](Raylogic-11G-1610-Lite)
