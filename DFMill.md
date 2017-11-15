@@ -14,9 +14,19 @@
 
 Производитель рекомендует использовать ArtCAM. У него конечно есть [бесплатная версия под Windows](http://www.artcam.com/free/), но софт проприетарный поэтому его рассматривать не будем.
 
-## SVG
 
-[gcodetools](https://github.com/cnc-club/gcodetools) - плагин для Inkscape. Мануал [здесь](http://www.cnc-club.ru/gcodetoolsru)
+## [gcodetools](https://github.com/cnc-club/gcodetools)
+
+Отличный плагин для Inkscape. Мануал [здесь](http://www.cnc-club.ru/gcodetoolsru), есть [обучающие видео на русском](http://www.cnc-club.ru/forum/viewtopic.php?f=15&t=34&start=400&p=27427#p27427).
+
+Установка на Linux:
+
+```
+cd /usr/share/inkscape/extensions
+sudo wget https://github.com/cnc-club/gcodetools/archive/master.zip
+unzip master.zip
+rm master.zip
+```
 
 
 ## Симуляция
