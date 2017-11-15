@@ -16,7 +16,7 @@
 
 ## SVG
 
-[gcodetools](https://github.com/cnc-club/gcodetools) - плагин для Inkscape
+[gcodetools](https://github.com/cnc-club/gcodetools) - плагин для Inkscape. Мануал [здесь](http://www.cnc-club.ru/gcodetoolsru)
 
 
 ## Симуляция
