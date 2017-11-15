@@ -13,9 +13,9 @@
 
 ## Удалённое управление
 
-По умол
+По умолчанию фрезер понимает [G-коды только формата Repetier](https://github.com/repetier/Repetier-Firmware/wiki/G-codes). Соответственно фрезер может управляться через [Octoprint](http://octoprint.org/) или [Repetier-Server](https://www.repetier-server.com/)
 
-
+Также на фрезер можно залить прошивку Grbl. Подробней о её преимуществах [тут](https://github.com/FabLab61/quick_start/wiki/Shapeoko-2#%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F-09)
 
 
 ## Основные G-коды
