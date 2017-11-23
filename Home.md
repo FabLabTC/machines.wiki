@@ -6,7 +6,7 @@
 * [Фрезерный станок DFMill](DFMill)
 * Мини фрезерный станок Roland iModella
 * [Лазерный гравер Raylogic 11G 1610 Лайт](Raylogic-11G-1610-Lite)
-* Лазерный гравер LTT6040 40x60 см
+* [Лазерный гравер LTT6040 40x60 см](LT6040)
 * Плоттер Roland CAMM-1 GS-24
 * Токарный станок JET BD-10VS
 * 3D принтер Voltera V-One
