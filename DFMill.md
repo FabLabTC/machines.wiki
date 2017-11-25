@@ -10,6 +10,7 @@
 | Точность позиционирования, мм/100 мм | 0.05 |
 | Тип цанги | ER |
 | Прошивка по умолчанию | [Repetier FW](https://www.repetier.com/documentation/repetier-firmware/), CNC mode M453 |
+| Baudrate по умолчанию | 250 000 |
 
 ## Удалённое управление
 
