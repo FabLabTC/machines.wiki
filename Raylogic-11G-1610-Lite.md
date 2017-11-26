@@ -74,7 +74,7 @@
 
 Стоимость резки зависит от суммарной длины прохода.
 Стоимость материала зависит от суммарной площади.
-Оба этих параметра можно посчитать по dxf файлу на (сервисе от dangerousprototypes](http://dangerousprototypes.com/store/lasercut). Его исходный код [здесь](https://github.com/Esauromano/DirtyLaserQuotes) 
+Оба этих параметра можно посчитать по dxf файлу на сервисе от  [dangerousprototypes](http://dangerousprototypes.com/store/lasercut). Его исходный код [здесь](https://github.com/Esauromano/DirtyLaserQuotes) 
 
 Для написания собственного софта можно использовать код от [LaserWeb](https://github.com/LaserWeb/LaserWeb4),[LasaurApp](https://github.com/stefanix/LasaurApp) и другие репозитории: https://github.com/nerdbeere/laser-calculator, 
 
