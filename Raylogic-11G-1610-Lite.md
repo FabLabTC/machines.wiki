@@ -76,7 +76,9 @@
 Стоимость материала зависит от суммарной площади.
 Оба этих параметра можно посчитать по dxf файлу на сервисе от  [dangerousprototypes](http://dangerousprototypes.com/store/lasercut). Его исходный код [здесь](https://github.com/Esauromano/DirtyLaserQuotes) 
 
-Для написания собственного софта можно использовать код от [LaserWeb](https://github.com/LaserWeb/LaserWeb4),[LasaurApp](https://github.com/stefanix/LasaurApp) и другие репозитории: https://github.com/nerdbeere/laser-calculator, 
+Для написания собственного софта можно использовать код от [LaserWeb](https://github.com/LaserWeb/LaserWeb4),[LasaurApp](https://github.com/stefanix/LasaurApp) и другие репозитории: https://github.com/nerdbeere/laser-calculator.
+
+Есть даже целое [исследование](https://www.researchgate.net/publication/309258347_Calculation_of_laser_cutting_costs)
 
 # Компоненты
 
