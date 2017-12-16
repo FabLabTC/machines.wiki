@@ -104,4 +104,4 @@
 ## Оргтехника
 
 * Струйный принтер Epson WorkForce WF-7110DTW
-* Лазерный принтер Brother HL-L2340DWR
+* Лазерный принтер [Brother HL-L2340DWR](brother-hl-l2340dwr)
