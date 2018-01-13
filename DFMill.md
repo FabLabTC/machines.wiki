@@ -71,3 +71,7 @@ openscam: error while loading shared libraries: libv8.so.3.14.5: cannot open sha
 ```
 
 Нужно установить `libv8-dev` : `sudo apt-get install libv8-dev`
+
+## Обслуживание
+
+Для замены фрезы используются ключи 30 мм (для гайки крепления цанги) и 21 мм (удерживается от проворачивания вал шпинделя)
