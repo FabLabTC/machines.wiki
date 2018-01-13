@@ -50,6 +50,7 @@ rm master.zip
 
 Примерная последовательность действий в gcodetools:
 
+0) Преобразовываем все объекты в контур
 1) Orientation points (глубину указываем отрицательную)
 2) Tools library
 3) Path to Gcode
