@@ -57,6 +57,12 @@ rm master.zip
 2) Tools library
 3) Path to Gcode
 
+## Pycam
+
+## HeeksCAD
+
+[Ubuntu PPA](https://code.launchpad.net/~neomilium/+archive/ubuntu/cam)
+
 
 ## Симуляция
 
