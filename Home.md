@@ -1,4 +1,4 @@
-# Список оборудования которое можно использовать в ЦМИТ
+# Список оборудования которое можно арендовать в ЦМИТ
 
 ## Высокотехнологичное оборудование
 
@@ -12,11 +12,6 @@
 * 3D принтер CTC Creator
 * 3D принтер Wanhao Duplicator i3 v2.1
 * 3D принтер Wanhao Duplicator 4S
-* 3D принтер Zortrax M200
-* 3D принтер Hercules
-* 3D принтер Wanhao Duplicator 7 D1.4
-* 3D принтер Picaso Designer
-* 3D сканер bq Ciclop 
 * Робо-рука Dobot Magician
 * [Швейная машинка с ЧПУ Brother Innov 950/950D](Brother-Innov-950)
 * Фотоаппарат Canon EOS 750D с объективом
