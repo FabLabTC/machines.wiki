@@ -4,7 +4,7 @@
 
 * [Фрезерный станок Steepline SL11А 040817](Steepline-SL11А)
 * [Фрезерный станок DFMill](DFMill)
-* Мини фрезерный станок Roland iModella
+* [Мини фрезерный станок Roland iModella](iModella)
 * [Лазерный гравер Raylogic 11G 1610 Лайт](Raylogic-11G-1610-Lite)
 * [Лазерный гравер LTT6040 40x60 см](LT6040)
 * [Плоттер Roland CAMM-1 GS-24](Roland-CAMM1-GS24)
