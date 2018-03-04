@@ -25,3 +25,7 @@
 Обрезать можно канцелярским ножом прям на поверхности плоттера. Для этого у него есть специальное углубление
 
 ![finish_cut](https://files.rolanddga.com/Files/GS-24_UsersManual/Responsive_HTML5/image/images/GS24_4-9_06.png)
+
+## Форматы файлов
+
+Импортировать файлы в Roland CutStudio можно в формате .eps и .ai. Добиться корректного импорта из Inkscape мне не удалось, пришлось пересохранить файл в Adobe Illustrator.
