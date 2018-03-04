@@ -5,3 +5,7 @@
 [InkCut](http://inkcut.sourceforge.net/)
 
 [Держатель для рисования](https://github.com/TheBeachLab/Roland_VinylDraw)
+
+## Процесс резки
+
+Если плоттер пишет BAD POSITION - нужно установить ролики в пределах белых меток
