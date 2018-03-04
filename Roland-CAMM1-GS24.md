@@ -6,6 +6,8 @@
 
 [Держатель для рисования](https://github.com/TheBeachLab/Roland_VinylDraw)
 
+[Официальный мануал в html](https://files.rolanddga.com/Files/GS-24_UsersManual/Responsive_HTML5/index.htm)
+
 ## Процесс резки
 
 Если плоттер пишет BAD POSITION - нужно установить ролики в пределах белых меток
