@@ -22,4 +22,4 @@
 
 Обрезать можно канцелярским ножом прям на поверхности плоттера. Для этого у него есть специальное углубление
 
-![finish_cut](ttps://files.rolanddga.com/Files/GS-24_UsersManual/Responsive_HTML5/image/images/GS24_4-9_06.png)
+![finish_cut](https://files.rolanddga.com/Files/GS-24_UsersManual/Responsive_HTML5/image/images/GS24_4-9_06.png)
