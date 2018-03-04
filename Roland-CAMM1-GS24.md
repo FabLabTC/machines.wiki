@@ -18,9 +18,9 @@
 
 ![knife](https://files.rolanddga.com/Files/GS-24_UsersManual/Responsive_HTML5/image/images/GS24_3_4_01.png)
 
-0 координат (левый верхний угол) устанавливается кнопкой ORIGIN
+0 координат (левый нижний угол) устанавливается кнопкой ORIGIN
 
-
+![knife](https://files.rolanddga.com/Files/GS-24_UsersManual/Responsive_HTML5/image/images/GS24_4_7_1_06.png)
 
 Обрезать можно канцелярским ножом прям на поверхности плоттера. Для этого у него есть специальное углубление
 
