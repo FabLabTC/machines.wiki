@@ -20,6 +20,8 @@
 
 ## Фрезы
 
+Диаметр хвостовика у оригинальной фрезы - 2.2 мм
+
 https://cncbit.ru/category/mikrofrezy-po-alyuminiyu/
 
 https://cnc-tehnologi.ru/sverlo-dlya-pechatnykh-plat
