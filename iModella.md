@@ -22,3 +22,5 @@
 
 https://cncbit.ru/category/mikrofrezy-po-alyuminiyu/
 
+https://cnc-tehnologi.ru/sverlo-dlya-pechatnykh-plat
+
