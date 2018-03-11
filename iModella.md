@@ -5,3 +5,5 @@
 [First Step Guide](http://icreate.rolanddg.com/iModela/download/dl/manual/iM-01_STA_EN.pdf)
 
 [Manual](http://icreate.rolanddg.com/iModela/download/dl/manual/iM-01_USE_EN.pdf)
+
+[Рекомендуемая](http://archive.fabacademy.org/archives/2017/doc/srm20.html) скорость фрезеровки печатных плат - 3-4мм/мин
