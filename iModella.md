@@ -38,6 +38,8 @@ https://cncbit.ru/category/mikrofrezy-po-alyuminiyu/
 
 https://cnc-tehnologi.ru/sverlo-dlya-pechatnykh-plat
 
+https://www.inventables.com/technologies/pcb-milling-bits
+
 ## Демо-проекты
 
 https://github.com/abardagjy/fabisp (https://github.com/abardagjy/fabisp/blob/master/hw/fabispkey/fab_mod/fabisp_cmp.png)
