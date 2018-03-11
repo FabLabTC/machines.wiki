@@ -44,6 +44,10 @@ https://www.inventables.com/technologies/pcb-milling-bits
 
 https://github.com/abardagjy/fabisp (https://github.com/abardagjy/fabisp/blob/master/hw/fabispkey/fab_mod/fabisp_cmp.png)
 
-## Форматы моделей
+## Софт форматы моделей
 
 Оригинальный софт понимает только формат `*.rmd`
+
+Также фрезер понимает формат rml
+
+Поэтому для пост-процессинга рекомендуем использовать http://fabmodules.org/
