@@ -50,4 +50,4 @@ https://github.com/abardagjy/fabisp (https://github.com/abardagjy/fabisp/blob/ma
 
 Также фрезер понимает формат rml
 
-Поэтому для пост-процессинга рекомендуем использовать http://fabmodules.org/
+Поэтому для пост-процессинга рекомендуем использовать http://fabmodules.org/ (понимает png и svg)
