@@ -10,8 +10,8 @@
 * [Плоттер Roland CAMM-1 GS-24](Roland-CAMM1-GS24)
 * Токарный станок JET BD-10VS
 * 3D принтер CTC Creator
-* 3D принтер Wanhao Duplicator i3 v2.1
-* 3D принтер Wanhao Duplicator 4S
+* [3D принтер Wanhao Duplicator i3 v2.1](duplicator_i3)
+* [3D принтер Wanhao Duplicator 4S](duplicator_4s)
 * Робо-рука Dobot Magician
 * [Швейная машинка с ЧПУ Brother Innov 950/950D](Brother-Innov-950)
 * Фотоаппарат Canon EOS 750D с объективом
