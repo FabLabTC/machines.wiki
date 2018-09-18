@@ -76,7 +76,7 @@
 
 https://github.com/FabLabLimerick/fablablimerick.github.io/wiki/Lasersaur-Material-Library
 
-# Оценка стоимость
+# Оценка стоимости
 
 Стоимость резки зависит от суммарной длины прохода.
 Стоимость материала зависит от суммарной площади.
@@ -85,7 +85,3 @@ https://github.com/FabLabLimerick/fablablimerick.github.io/wiki/Lasersaur-Materi
 Для написания собственного софта можно использовать код от [LaserWeb](https://github.com/LaserWeb/LaserWeb4),[LasaurApp](https://github.com/stefanix/LasaurApp) и другие репозитории: https://github.com/nerdbeere/laser-calculator.
 
 Есть даже целое [исследование](https://www.researchgate.net/publication/309258347_Calculation_of_laser_cutting_costs)
-
-# Компоненты
-
-Из чего собран лазер:
