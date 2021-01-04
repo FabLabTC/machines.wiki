@@ -1,6 +1,6 @@
 Wanhao Duplicator 4S
 
-Прошивка по умолчанию: Sailfish 7.7
+Прошивка по умолчанию: Sailfish 7.7 (https://www.thingiverse.com/thing:32084)
 
 Рабочий объём: 225 х 150 х 145
 
@@ -11,3 +11,9 @@ Settngs -> Printer -> Custom FDM printer
 G-code Flavor: Makerbot
 
 Утилита для конвертации gcode в gpx: [x3g](https://github.com/markwal/GPX)
+
+Самый простой способ установить Slic3r в Ubuntu/LinuxMint : `sudo apt-get install slic3r`
+
+Для того чтобы убедиться что принтер настроен правильно откройте порт `sudo picocom -b 115200 --echo /dev/ttyACM0` и пошлите команду `G0 X0 Y0`
+
+`dmesg | grep tty` - чтоб определить нужный порт
