@@ -6,7 +6,7 @@ Wanhao Duplicator 4S
 
 Settngs -> Printer -> Custom FDM printer
 
-Формат G-кода который нативно читает принтер: x3g
+Формат G-кода который нативно читает принтер: x3g (расширенная версия s3g, акроним от Sanguino3 Gcode). Спецификация языка [тут](https://github.com/makerbot/s3g/blob/master/doc/s3gProtocol.md)
 
 G-code Flavor: Makerbot
 
