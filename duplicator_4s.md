@@ -12,7 +12,7 @@ Settngs -> Printer -> Custom FDM printer
 
 G-code Flavor: Makerbot
 
-Утилита для конвертации gcode в gpx: [x3g](https://github.com/markwal/GPX)
+Утилита для конвертации gcode в x3g: [gpx](https://github.com/markwal/GPX)
 
 Самый простой способ установить Slic3r в Ubuntu/LinuxMint : `sudo apt-get install slic3r`
 
