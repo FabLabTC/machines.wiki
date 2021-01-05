@@ -21,6 +21,8 @@ G-code Flavor: Makerbot
 ```
 dmesg | grep tty
 echo "G0 X0 Y0" | gpx -s -i /dev/ttyACM0
+echo "M135 T0" | gpx -s -i /dev/ttyACM0
+M106 P1
 ```
 
 `dmesg | grep tty` - чтоб определить нужный порт
