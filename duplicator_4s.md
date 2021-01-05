@@ -16,6 +16,11 @@ G-code Flavor: Makerbot
 
 Самый простой способ установить Slic3r в Ubuntu/LinuxMint : `sudo apt-get install slic3r`
 
-Для того чтобы убедиться что принтер настроен правильно откройте порт `sudo picocom -b 115200 --echo /dev/ttyACM0` и пошлите команду `G0 X0 Y0`
+Команды, которые могут быть полезны для того чтобы убедиться что принтер настроен правильно 
+
+```
+dmesg | grep tty
+echo "G0 X0 Y0" | gpx -s -i /dev/ttyACM0
+```
 
 `dmesg | grep tty` - чтоб определить нужный порт
